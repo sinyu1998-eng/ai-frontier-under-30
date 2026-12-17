@@ -4,7 +4,7 @@
 
 | 等级 | 定义 | 本包中的例子 |
 | --- | --- | --- |
-| **A · 公开可核验** | 第三方可独立点开或调用 API 验证，不依赖本人自述 | 25 个自有仓库的 star/fork/commit、VTEP 公开研究仓库与白皮书全文、5 个代码样本、线上 Pages |
+| **A · 公开可核验** | 第三方可独立点开或调用 API 验证，不依赖本人自述 | 15 个公开自有仓库及 25 个自有仓库的 star/fork/commit、VTEP 公开研究仓库与白皮书全文、5 个代码样本、线上 Pages |
 | **B · 元数据齐全，原件待补** | 题目、会议/期刊、年份、作者位次都明确，但工作区里没有 PDF / 证书 / 手册 | 4 次一作会议报告、IAMCR 2025 两项、《声屏世界》期刊二作 |
 | **C · 未发表 / 在审 / 自述** | 草稿、研究计划、在审稿件、年龄与 base 地等自述信息 | CUHK PhD proposal、硕士论文草稿、2 篇在审、年龄 28 |
 
@@ -39,6 +39,10 @@ curl -s "https://api.github.com/users/sinyu1998-eng/repos?per_page=100" \
 # 研究仓库文件树
 curl -s "https://api.github.com/repos/sinyu1998-eng/verifiable-trade-events/git/trees/main?recursive=1"
 ```
+
+## 口径与补充
+
+> **口径与限流说明**：访客视角公开仓库 18 个（15 自有 + 3 fork），star 合计 1，该星属于 fork 上游模板仓库，非自有成果。2026-12-17 首次跑 `verify.py` 时 VTEP 文件树 API 返回 `403 rate limit exceeded`（并发采集触发限流），属**临时不可用**而非证据缺失；随后用带 token 的 tree API 复核到 17 个文件全量在线。脚本对失败项降级为「跳过」，不写成「无证据」。
 
 ## 升级规则
 

@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | **Under 30** | 28 岁（2026-10 蚂上加速器报名方案登记） | 本地材料，属自述口径，如需硬证明由本人提供证件 |
 | **研究** | 4 次国际会议**第一作者**报告（IAMCR 2023 / AEJMC 2024 / Athens Global Studies 2024 / 中国公共传播学术会议 2022）、1 篇中文期刊**第二作者**发表《声屏世界》2020；另有 2 篇在审（明确标「在审」，非已刊） | [`papers/PUBLICATIONS.md`](papers/PUBLICATIONS.md) · 元数据齐全，**多数原件待补（B 级）** |
-| **工程** | ASU M.Eng. Computer Science (AI) 在读；Texas A&M PhD coursework；25 个自有公开仓库、158 次提交、18 个仓库有本人署名提交；**0 star / 0 fork** | [`code/REPOSITORIES.md`](code/REPOSITORIES.md) · GitHub API 可复现（A 级） |
+| **工程** | ASU M.Eng. Computer Science (AI) 在读；Texas A&M PhD coursework；25 个自有仓库（其中 15 个公开）、158 次提交、18 个仓库有本人署名提交；**0 star / 0 fork** | [`code/REPOSITORIES.md`](code/REPOSITORIES.md) · GitHub API 可复现（A 级） |
 
 最贴合「AI 前沿」的两条实证/研究主线：
 
@@ -40,6 +40,10 @@
 | 开源与社区黑马：**GitHub 高星**、Product Hunt 榜首、**双创大赛** | **高星不符合（0 star）**；**双创大赛接近**：德邻杯报名 BP、浙大校友大赛路演、梦想小镇金钥匙评审报名、ETH Shenzhen 一页纸、蚂上加速器 03 期报名（DuoDuoLand 渠道）等真实材料，但**无获奖/入选证明**，报名不等于入选 |
 
 > 一句诚实的话：**这是一份「研究者转创始人」中间态的档案**，不是任何一类画像的标准样本。官方推文自己把「从 Researcher 到 Founder，哪一步是真正跨过去的门槛」列为饭局话题——这个中间态恰好是可讨论的位置，而不是需要伪装掉的位置。
+
+## 一个口径说明（访客视角）
+
+`/users/sinyu1998-eng/repos` 只返回**公开**仓库，实测 **18 个**（15 个自有非 fork + 3 个 fork），star 合计 1、fork 合计 0；那 1 个 star 属于 fork 的 `qianruhuang.github.io`（上游模板仓库），不是自有成果。而 `/user/repos`（当前 token 有权限的全部）返回 31 个，其中 7 个私有、3 个属另一账号。审核人点开 GitHub 主页看到的是 **18 个**，所以材料统一写「25 个自有仓库，其中 15 个公开」，不写「25 个公开仓库」。
 
 ## 证据等级
 
