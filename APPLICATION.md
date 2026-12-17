@@ -46,6 +46,7 @@ GitHub 主页        https://github.com/sinyu1998-eng
 VTEP 研究仓库       https://github.com/sinyu1998-eng/verifiable-trade-events
 VTEP 白皮书         https://sinyu1998-eng.github.io/verifiable-trade-events/whitepaper.html
 对外研究/构建页     https://sinyu1998-eng.github.io/ai-frontier-under-30/
+课程与训练          https://sinyu1998-eng.github.io/ai-frontier-under-30/courses/
 个人作品集          https://sinyu1998-eng.github.io/
 联系与付款官方入口   https://sinyu1998-eng.github.io/pay/
 邮箱                sinyu1998@gmail.com
@@ -64,6 +65,7 @@ VTEP 白皮书         https://sinyu1998-eng.github.io/verifiable-trade-events/w
 | 机构融资 / Under30 榜单 / 出海收入 | 无经核验证据 |
 | 顶会/期刊「已发表」用于 2 篇在审稿件 | CV 原文即「据实标注，不虚报已刊」 |
 | 双创大赛「获奖」 | 有报名与路演材料，无获奖证明 |
+| 「成绩单已核验」/ 具体单科成绩、学分 | 工作区无成绩单原件；课程页只登记课程名与出处，成绩须本人按官方成绩单补 |
 
 ## 8. 提交前检查清单
 

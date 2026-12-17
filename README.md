@@ -59,6 +59,8 @@
 
 | 路径 | 内容 |
 | --- | --- |
+| [`courses/`](courses/index.html) | 课程与训练页：ASU 工程课、证书课、暑校、方法工具箱，逐条标出处与证据等级（2026-12-18 新增） |
+| [`courses/COURSEWORK.md`](courses/COURSEWORK.md) | 完整课程清单与 B→A 升级规则；无成绩单原件，不写成绩/学分 |
 | [`papers/PUBLICATIONS.md`](papers/PUBLICATIONS.md) | 论文与研究文本索引，逐条标作者位次与证据等级 |
 | [`papers/RESEARCH_VTEP.md`](papers/RESEARCH_VTEP.md) | VTEP 研究文档全文（242 行，从公开 MIT 仓库搬运） |
 | [`code/REPOSITORIES.md`](code/REPOSITORIES.md) | 31 个可见仓库的真实权属/star/fork/commit/作者清单 |
